@@ -1,0 +1,14 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Program Files\\Apache Software Foundation\\Tomcat 11.0\\lib\\jsp-api.jar",
+        "c:\\Program Files\\Apache Software Foundation\\Tomcat 11.0\\lib\\servlet-api.jar",
+        "web/WEB-INF/lib/mysql-connector-j-8.0.33.jar",
+        "web/WEB-INF/lib/itextpdf-5.5.13.2.jar",
+        "web/WEB-INF/lib/servlet-api.jar",
+        "web/WEB-INF/lib/javax.servlet-api-4.0.1.jar",
+        "d:\\Random Shit\\javax.servlet-api-4.0.1.jar"
+    ],
+    "java.project.outputPath": "web/WEB-INF/classes",
+    "java.debug.settings.onBuildFailureProceed": true
+}
